@@ -1,4 +1,10 @@
-﻿using System.Windows;
+﻿using System.IO;
+using System.Windows;
+
+/**
+ * DatabaseConfig
+ * Holds the database configuration data for the application database connection.
+ */
 
 namespace Spruce_Wood_Loggers_Cut_Tracker
 {
@@ -6,6 +12,7 @@ namespace Spruce_Wood_Loggers_Cut_Tracker
     {
         public string ipAddress { get; set; }
         public int port { get; set; }
+        public string databaseName { get; set; }
         public string username { get; set; }
         public string password { get; set; }
 
@@ -13,7 +20,7 @@ namespace Spruce_Wood_Loggers_Cut_Tracker
         {
             try
             {
-                return Environment.CurrentDirectory + @"\CutTrackerDBSettings.json";
+                return Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "CutTrackerDBSettings.json");
             }
             catch (Exception ex)
             {

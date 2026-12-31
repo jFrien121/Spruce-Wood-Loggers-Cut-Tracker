@@ -1,9 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Spruce_Wood_Loggers_Cut_Tracker.Database_Objects;
-using System;
-using System.Collections.Generic;
 using System.IO;
-using System.Text;
 using System.Text.Json;
 using System.Windows;
 
@@ -31,7 +28,7 @@ namespace Spruce_Wood_Loggers_Cut_Tracker
                 string json = File.ReadAllText(DatabaseConfig.getConfigPath());
 
                 DatabaseConfig dbConfig = JsonSerializer.Deserialize<DatabaseConfig>(json)!;
-                options.UseNpgsql($"Host={dbConfig.ipAddress};Port={dbConfig.port};Database=Cut_Tracker_Database;" +
+                options.UseNpgsql($"Host={dbConfig.ipAddress};Port={dbConfig.port};Database={dbConfig.databaseName};" +
                     $"Username={dbConfig.username};Password={dbConfig.password}");
             }
             catch (Exception ex)
@@ -48,7 +45,6 @@ namespace Spruce_Wood_Loggers_Cut_Tracker
         {
             try
             {
-
                 modelBuilder.Entity<Bundle>()
                     .Property(x => x.timeProcessed)
                     .HasColumnType("timestamp without time zone");

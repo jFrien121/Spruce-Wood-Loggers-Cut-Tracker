@@ -1,6 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿/**
+ * CutLength
+ * Holds the cut length data for the database
+ */
 
 namespace Spruce_Wood_Loggers_Cut_Tracker.Database_Objects
 {

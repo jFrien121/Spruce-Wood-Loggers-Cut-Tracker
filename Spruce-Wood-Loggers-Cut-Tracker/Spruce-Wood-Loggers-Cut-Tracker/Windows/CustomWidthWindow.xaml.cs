@@ -1,6 +1,12 @@
 ﻿using System.Windows;
 using System.Windows.Controls;
 
+/**
+ * CustomWidthWindow
+ * 
+ * Window that allows the user to select a custom width for a cut entry
+ */
+
 namespace Spruce_Wood_Loggers_Cut_Tracker
 {
     /// <summary>
@@ -36,8 +42,6 @@ namespace Spruce_Wood_Loggers_Cut_Tracker
         {
             try
             {
-
-
                 var button = sender as Button;
                 var textBlock = button!.Content as TextBlock;
 

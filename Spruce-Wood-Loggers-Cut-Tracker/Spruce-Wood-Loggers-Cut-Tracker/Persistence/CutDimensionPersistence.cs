@@ -1,16 +1,18 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Spruce_Wood_Loggers_Cut_Tracker.Database_Objects;
-using System;
-using System.Collections.Generic;
-using System.Text;
-using System.Transactions;
 using System.Windows;
+
+/**
+ * CutDimensionPersistence
+ * Handle database persistence for cut dimension data.
+ */
 
 namespace Spruce_Wood_Loggers_Cut_Tracker.Persistence
 {
     class CutDimensionPersistence
     {
 
+        // Load all cut lengths from db
         public static async Task<List<double>> LoadCutLengths()
         {
 
@@ -22,6 +24,7 @@ namespace Spruce_Wood_Loggers_Cut_Tracker.Persistence
                 {
                     cutLengths = await db.CutLengths.Select(l => l.length).ToListAsync();
                 }
+                // Sort the cut lengths in ascending order
                 cutLengths.Sort((a, b) => a.CompareTo(b));
             }
             catch (Exception ex)
@@ -35,6 +38,7 @@ namespace Spruce_Wood_Loggers_Cut_Tracker.Persistence
             return cutLengths;
         }
 
+        // Load all cut thickness and width combinations from db
         public static async Task<List<CutSize>> LoadCutSizes()
         {
             List<CutSize> cutSizes = new List<CutSize>();
@@ -65,6 +69,7 @@ namespace Spruce_Wood_Loggers_Cut_Tracker.Persistence
             return cutSizes;
         }
 
+        // Load all standard number of pieces from db
         public static async Task<List<int>> LoadStandardNumPieces(double thickness, double width)
         {
             List<int> standardNumPieces = new List<int>();

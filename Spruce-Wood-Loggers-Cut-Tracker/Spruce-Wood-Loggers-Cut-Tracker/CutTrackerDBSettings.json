@@ -1,6 +1,7 @@
 {
   "ipAddress": "localhost",
   "port": 5432,
+  "databaseName": "Cut_Tracker_Database",
   "username": "CutTrackerUser",
   "password": "123"
 }

@@ -1,4 +1,8 @@
-﻿
+﻿/**
+ * StandardSizeRelationship
+ * Holds the relationship data between standard sizes and cut sizes for the database
+ */
+
 namespace Spruce_Wood_Loggers_Cut_Tracker.Database_Objects
 {
     class StandardSizeRelationship

@@ -2,6 +2,13 @@
 using System.Windows;
 using System.Windows.Controls;
 
+/**
+ * PieceSelectionWindow
+ * 
+ * Window that allows the user to select a number of pieces for a lift, 
+ * or select a custom number of pieces to enter.
+ */
+
 namespace Spruce_Wood_Loggers_Cut_Tracker
 {
     /// <summary>

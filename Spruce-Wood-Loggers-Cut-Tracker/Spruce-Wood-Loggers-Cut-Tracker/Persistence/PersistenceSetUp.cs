@@ -1,6 +1,11 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using System.Windows;
 
+/**
+ * PersistenceSetUp
+ * Set up database persistence for the application.
+ */
+
 namespace Spruce_Wood_Loggers_Cut_Tracker.Persistence
 {
     class PersistenceSetUp

@@ -1,4 +1,8 @@
-﻿
+﻿/**
+ * CutSize
+ * Holds the cut size data (thickness and width) for the database
+ */
+
 namespace Spruce_Wood_Loggers_Cut_Tracker.Database_Objects
 {
     class CutSize

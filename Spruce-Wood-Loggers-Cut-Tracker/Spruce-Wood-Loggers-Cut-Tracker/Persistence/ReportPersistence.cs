@@ -1,8 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Spruce_Wood_Loggers_Cut_Tracker.Database_Objects;
-using System;
-using System.Collections.Generic;
-using System.Text;
 using System.Windows;
 
 /**

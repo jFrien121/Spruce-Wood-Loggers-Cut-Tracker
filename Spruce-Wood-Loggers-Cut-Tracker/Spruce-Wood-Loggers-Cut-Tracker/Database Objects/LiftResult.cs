@@ -1,4 +1,8 @@
-﻿
+﻿/**
+ * LiftResult
+ * Holds the lift result data for the database
+ */
+
 namespace Spruce_Wood_Loggers_Cut_Tracker.Database_Objects
 {
     internal class LiftResult

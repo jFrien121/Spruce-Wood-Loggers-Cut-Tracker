@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-/**
+﻿/**
  * Bundle
  * Holds information about a processed bundle of logs
  */
