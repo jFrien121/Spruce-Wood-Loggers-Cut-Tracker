@@ -1,5 +1,6 @@
 ﻿using MaterialDesignThemes.Wpf;
 using Spruce_Wood_Loggers_Cut_Tracker.Database_Objects;
+using Spruce_Wood_Loggers_Cut_Tracker.Helper_Classes;
 using Spruce_Wood_Loggers_Cut_Tracker.Persistence;
 using System.Windows;
 using System.Windows.Controls;
@@ -243,7 +244,7 @@ namespace Spruce_Wood_Loggers_Cut_Tracker
         {
             try
             {
-                string filePath = Environment.CurrentDirectory + @"\Daily-Reports\Production-Report-"
+                string filePath = AppPaths.ReportsDirectory + @"\Production-Report-"
                                     + DateTime.Now.ToString("yyyy-MM-dd_HH'h'-mm'm'") + ".pdf";
                 var liftResults = await ReportPersistence.LoadLiftNumbersPerDimension();
                 var fbmResutls = await ReportPersistence.LoadTotalDailyFBM();

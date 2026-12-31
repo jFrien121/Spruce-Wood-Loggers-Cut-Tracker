@@ -1,4 +1,6 @@
-﻿using System.IO;
+﻿using Spruce_Wood_Loggers_Cut_Tracker.Helper_Classes;
+using System.Configuration;
+using System.IO;
 using System.Windows;
 
 /**
@@ -20,7 +22,7 @@ namespace Spruce_Wood_Loggers_Cut_Tracker
         {
             try
             {
-                return Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "CutTrackerDBSettings.json");
+                return AppPaths.ConfigPath;
             }
             catch (Exception ex)
             {
