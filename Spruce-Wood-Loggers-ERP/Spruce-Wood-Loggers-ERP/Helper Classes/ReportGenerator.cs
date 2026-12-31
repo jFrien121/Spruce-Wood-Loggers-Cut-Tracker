@@ -2,10 +2,7 @@
 using MigraDoc.DocumentObjectModel.Tables;
 using MigraDoc.Rendering;
 using Spruce_Wood_Loggers_ERP.Database_Objects;
-using System;
-using System.Collections.Generic;
 using System.IO;
-using System.Text;
 using System.Windows;
 
 /**
@@ -125,36 +122,16 @@ namespace Spruce_Wood_Loggers_ERP
 
                 headerRow.Height = Unit.FromInch(0.4);
 
-                headerRow.VerticalAlignment =
-                    MigraDoc.DocumentObjectModel.Tables.VerticalAlignment.Center;
+                headerRow.VerticalAlignment = MigraDoc.DocumentObjectModel.Tables.VerticalAlignment.Center;
 
-                headerRow.Shading.Color =
-                    Colors.DarkSlateGray;
+                headerRow.Shading.Color = Colors.DarkSlateGray;
 
-                AddCellText(
-                    headerRow.Cells[0],
-                    " ",
-                    true);
+                AddCellText(headerRow.Cells[0], " ", true);
+                AddCellText(headerRow.Cells[1], "Length", true);
+                AddCellText(headerRow.Cells[2],"Thickness", true);
+                AddCellText(headerRow.Cells[3], "Width", true);
 
-                AddCellText(
-                    headerRow.Cells[1],
-                    "Length",
-                    true);
-
-                AddCellText(
-                    headerRow.Cells[2],
-                    "Thickness",
-                    true);
-
-                AddCellText(
-                    headerRow.Cells[3],
-                    "Width",
-                    true);
-
-                AddCellText(
-                    headerRow.Cells[4],
-                    "Number of Lifts",
-                    true);
+                AddCellText(headerRow.Cells[4], "Number of Lifts", true);
 
                 // Data rows -----------------------------------------------
 
@@ -166,35 +143,19 @@ namespace Spruce_Wood_Loggers_ERP
 
                     row.Height = Unit.FromInch(0.35);
 
-                    row.VerticalAlignment =
-                        MigraDoc.DocumentObjectModel.Tables.VerticalAlignment.Center;
+                    row.VerticalAlignment = MigraDoc.DocumentObjectModel.Tables.VerticalAlignment.Center;
 
                     // Alternating row background
                     if (i % 2 == 0)
                     {
-                        row.Shading.Color =
-                            Colors.WhiteSmoke;
+                        row.Shading.Color = Colors.WhiteSmoke;
                     }
 
-                    AddCellText(
-                        row.Cells[0],
-                        (i + 1).ToString());
-
-                    AddCellText(
-                        row.Cells[1],
-                        FormatDimension(item.length, true));
-
-                    AddCellText(
-                        row.Cells[2],
-                        FormatDimension(item.thickness, false));
-
-                    AddCellText(
-                        row.Cells[3],
-                        FormatDimension(item.width, false));
-
-                    AddCellText(
-                        row.Cells[4],
-                        item.numberOfLifts.ToString());
+                    AddCellText(row.Cells[0], (i + 1).ToString());
+                    AddCellText(row.Cells[1], FormatDimension(item.length, true));
+                    AddCellText(row.Cells[2], FormatDimension(item.thickness, false));
+                    AddCellText(row.Cells[3], FormatDimension(item.width, false));
+                    AddCellText(row.Cells[4], item.numberOfLifts.ToString());
                 }
 
                 // Result / summary value ----------------------------------
@@ -227,34 +188,24 @@ namespace Spruce_Wood_Loggers_ERP
                 Cell nameCell = resultRow.Cells[0];
                 nameCell.Shading.Color = Colors.DarkSlateGray;
 
-                Paragraph nameParagraph =
-                    nameCell.AddParagraph();
+                Paragraph nameParagraph = nameCell.AddParagraph();
 
-                nameParagraph.Format.Alignment =
-                    ParagraphAlignment.Center;
-
+                nameParagraph.Format.Alignment = ParagraphAlignment.Center;
                 nameParagraph.Format.Font.Size = 10;
                 nameParagraph.Format.Font.Bold = true;
-
                 nameParagraph.Format.Font.Color = Colors.White;
-
                 nameParagraph.AddText("Total FBM");
 
                 // Value cell -----------------------------------------
 
                 Cell valueCell = resultRow.Cells[1];
 
-                Paragraph valueParagraph =
-                    valueCell.AddParagraph();
+                Paragraph valueParagraph = valueCell.AddParagraph();
 
-                valueParagraph.Format.Alignment =
-                    ParagraphAlignment.Center;
-
+                valueParagraph.Format.Alignment = ParagraphAlignment.Center;
                 valueParagraph.Format.Font.Size = 10;
                 valueParagraph.Format.Font.Bold = true;
-
-                valueParagraph.AddText(
-                    fbm.ToString("N0") + " FBM");
+                valueParagraph.AddText(fbm.ToString("N0") + " FBM");
 
                 // Footer --------------------------------------------------
 
@@ -302,8 +253,7 @@ namespace Spruce_Wood_Loggers_ERP
             {
                 Paragraph paragraph = cell.AddParagraph();
 
-                paragraph.Format.Alignment =
-                    ParagraphAlignment.Center;
+                paragraph.Format.Alignment = ParagraphAlignment.Center;
 
                 paragraph.Format.SpaceBefore = 0;
                 paragraph.Format.SpaceAfter = 0;
@@ -325,7 +275,6 @@ namespace Spruce_Wood_Loggers_ERP
                     MessageBoxButton.OK,
                     MessageBoxImage.Error);
             }
-
         }
     }
 }

@@ -3,16 +3,18 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:local="clr-namespace:Spruce_Wood_Loggers_ERP"
 			 xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
-             StartupUri="Spruce_Wood_Loggers_Cut_Tracker.xaml">
+             StartupUri="Windows/Spruce_Wood_Loggers_Cut_Tracker.xaml">
     <Application.Resources>
 		<ResourceDictionary>
 			<ResourceDictionary.MergedDictionaries>
+                <!-- Program Colour Palette set -->
 				<materialDesign:CustomColorTheme 
 					BaseTheme="Light"
 					PrimaryColor="#907764"
 					SecondaryColor="#27614d" />
 
-				<ResourceDictionary Source="pack://application:,,,/MaterialDesignThemes.Wpf;component/Themes/MaterialDesign2.Defaults.xaml" />
+                <!-- Material Design Theme Imported for styling -->
+                <ResourceDictionary Source="pack://application:,,,/MaterialDesignThemes.Wpf;component/Themes/MaterialDesign2.Defaults.xaml" />
 			</ResourceDictionary.MergedDictionaries>
 		</ResourceDictionary>
 	</Application.Resources>

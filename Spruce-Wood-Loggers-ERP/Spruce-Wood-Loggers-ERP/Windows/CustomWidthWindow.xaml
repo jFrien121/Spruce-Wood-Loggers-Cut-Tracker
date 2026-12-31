@@ -10,204 +10,187 @@
         Title="CustomWidthWindow" Height="360" Width="640">
 
 	<WindowChrome.WindowChrome>
-		<WindowChrome
-        CaptionHeight="0"
-        ResizeBorderThickness="5"
-        CornerRadius="0"
-        GlassFrameThickness="0"/>
+		<WindowChrome CaptionHeight="0"
+					  ResizeBorderThickness="5"
+					  CornerRadius="0"
+					  GlassFrameThickness="0"/>
 	</WindowChrome.WindowChrome>
+    
 	<Border BorderBrush="LightGray"
-        BorderThickness="2">
+			BorderThickness="2">
 
 		<Viewbox Stretch="Uniform">
 			<Grid>
 				<Button x:Name="PiecesWideClose_Button"
-				HorizontalAlignment="Right" 
-				Background="Transparent" 
-				VerticalAlignment="Top" 
-				Padding="0,0" 
-				BorderBrush="Transparent" 
-				Height="50"
-				Click="PiecesWideClose_Button_Click">
+						HorizontalAlignment="Right" 
+						Background="Transparent" 
+						VerticalAlignment="Top" 
+						Padding="0,0" 
+						BorderBrush="Transparent" 
+						Height="50"
+						Click="PiecesWideClose_Button_Click">
 					<materialDesign:PackIcon Kind="Close" 
-							 HorizontalAlignment="Right" 
-							 Width="50" 
-							 Height="50"
-							 Foreground="Gray"/>
+											 HorizontalAlignment="Right" 
+											 Width="50" 
+											 Height="50"
+											 Foreground="Gray"/>
 				</Button>
 
-				<StackPanel VerticalAlignment="Center" Margin="20,10,20,5">
+				<StackPanel VerticalAlignment="Center" 
+                            Margin="20,10,20,5">
 
-					<TextBlock 
-			Text="Pieces Wide" 
-			HorizontalAlignment="Center" 
-			Margin="0,0,0,25" 
-			FontWeight="Bold" 
-			FontSize="30"/>
+					<TextBlock Text="Pieces Wide" 
+							   HorizontalAlignment="Center" 
+							   Margin="0,0,0,25" 
+							   FontWeight="Bold" 
+							   FontSize="30"/>
 
-					<StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
-						<Button
-					Margin="3px"
-					materialDesign:ButtonAssist.CornerRadius="5"
-					IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
-					Style="{StaticResource MaterialDesignRaisedButton}"
-					Padding="2px"
-					Height="65px"
-					Width="80px" 
-					Click="WidthButton_Click">
-							<TextBlock
-						Text="6"
-						FontSize="25px"
-						TextWrapping="Wrap"
-						TextAlignment="Center"
-						Foreground="White"/>
+					<StackPanel Orientation="Horizontal" 
+                                HorizontalAlignment="Center">
+						<Button Margin="3px"
+								materialDesign:ButtonAssist.CornerRadius="5"
+								IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+								Style="{StaticResource MaterialDesignRaisedButton}"
+								Padding="2px"
+								Height="65px"
+								Width="80px" 
+								Click="WidthButton_Click">
+							<TextBlock Text="6"
+									   FontSize="25px"
+									   TextWrapping="Wrap"
+									   TextAlignment="Center"
+									   Foreground="White"/>
 						</Button>
-						<Button
-					Margin="3px"
-					materialDesign:ButtonAssist.CornerRadius="5"
-					IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
-					Style="{StaticResource MaterialDesignRaisedButton}"
-					Padding="2px"
-					Height="65px"
-					Width="80px" 
-					Click="WidthButton_Click">
-							<TextBlock
-						Text="7"
-						FontSize="25px"
-						TextWrapping="Wrap"
-						TextAlignment="Center"
-						Foreground="White"/>
+						<Button Margin="3px"
+								materialDesign:ButtonAssist.CornerRadius="5"
+								IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+								Style="{StaticResource MaterialDesignRaisedButton}"
+								Padding="2px"
+								Height="65px"
+								Width="80px" 
+								Click="WidthButton_Click">
+							<TextBlock Text="7"
+									   FontSize="25px"
+									   TextWrapping="Wrap"
+									   TextAlignment="Center"
+									   Foreground="White"/>
 						</Button>
-						<Button
-					Margin="3px"
-					materialDesign:ButtonAssist.CornerRadius="5"
-					IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
-					Style="{StaticResource MaterialDesignRaisedButton}"
-					Padding="2px"
-					Height="65px"
-					Width="80px" 
-					Click="WidthButton_Click">
-							<TextBlock
-						Text="8"
-						FontSize="25px"
-						TextWrapping="Wrap"
-						TextAlignment="Center"
-						Foreground="White"/>
+						<Button Margin="3px"
+								materialDesign:ButtonAssist.CornerRadius="5"
+								IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+								Style="{StaticResource MaterialDesignRaisedButton}"
+								Padding="2px"
+								Height="65px"
+								Width="80px" 
+								Click="WidthButton_Click">
+							<TextBlock Text="8"
+									   FontSize="25px"
+									   TextWrapping="Wrap"
+									   TextAlignment="Center"
+									   Foreground="White"/>
 						</Button>
-						<Button
-					Margin="3px"
-					materialDesign:ButtonAssist.CornerRadius="5"
-					IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
-					Style="{StaticResource MaterialDesignRaisedButton}"
-					Padding="2px"
-					Height="65px"
-					Width="80px"
-					Click="WidthButton_Click">
-							<TextBlock
-						Text="9"
-						FontSize="25px"
-						TextWrapping="Wrap"
-						TextAlignment="Center"
-						Foreground="White"/>
+						<Button Margin="3px"
+								materialDesign:ButtonAssist.CornerRadius="5"
+								IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+								Style="{StaticResource MaterialDesignRaisedButton}"
+								Padding="2px"
+								Height="65px"
+								Width="80px"
+								Click="WidthButton_Click">
+							<TextBlock Text="9"
+									   FontSize="25px"
+									   TextWrapping="Wrap"
+									   TextAlignment="Center"
+									   Foreground="White"/>
 						</Button>
-						<Button
-					Margin="3px"
-					materialDesign:ButtonAssist.CornerRadius="5"
-					IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
-					Style="{StaticResource MaterialDesignRaisedButton}"
-					Padding="2px"
-					Height="65px"
-					Width="80px" 
-					Click="WidthButton_Click">
-							<TextBlock
-						Text="10"
-						FontSize="25px"
-						TextWrapping="Wrap"
-						TextAlignment="Center"
-						Foreground="White"/>
+						<Button Margin="3px"
+								materialDesign:ButtonAssist.CornerRadius="5"
+								IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+								Style="{StaticResource MaterialDesignRaisedButton}"
+								Padding="2px"
+								Height="65px"
+								Width="80px" 
+								Click="WidthButton_Click">
+							<TextBlock Text="10"
+									   FontSize="25px"
+									   TextWrapping="Wrap"
+									   TextAlignment="Center"
+									   Foreground="White"/>
 						</Button>
 					</StackPanel>
 
-					<StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,15">
-						<Button
-					Margin="3px"
-					materialDesign:ButtonAssist.CornerRadius="5"
-					IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
-					Style="{StaticResource MaterialDesignRaisedButton}"
-					Padding="2px"
-					Height="65px"
-					Width="80px" 
-					Click="WidthButton_Click">
-							<TextBlock
-						Text="11"
-						FontSize="25px"
-						TextWrapping="Wrap"
-						TextAlignment="Center"
-						Foreground="White"/>
+					<StackPanel Orientation="Horizontal" 
+                                HorizontalAlignment="Center" 
+                                Margin="0,15">
+						<Button Margin="3px"
+								materialDesign:ButtonAssist.CornerRadius="5"
+								IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+								Style="{StaticResource MaterialDesignRaisedButton}"
+								Padding="2px"
+								Height="65px"
+								Width="80px" 
+								Click="WidthButton_Click">
+							<TextBlock Text="11"
+									   FontSize="25px"
+									   TextWrapping="Wrap"
+									   TextAlignment="Center"
+									   Foreground="White"/>
 						</Button>
-						<Button
-					Margin="3px"
-					materialDesign:ButtonAssist.CornerRadius="5"
-					IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
-					Style="{StaticResource MaterialDesignRaisedButton}"
-					Padding="2px"
-					Height="65px"
-					Width="80px" 
-					Click="WidthButton_Click">
-							<TextBlock
-						Text="12"
-						FontSize="25px"
-						TextWrapping="Wrap"
-						TextAlignment="Center"
-						Foreground="White"/>
+						<Button Margin="3px"
+								materialDesign:ButtonAssist.CornerRadius="5"
+								IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+								Style="{StaticResource MaterialDesignRaisedButton}"
+								Padding="2px"
+								Height="65px"
+								Width="80px" 
+								Click="WidthButton_Click">
+							<TextBlock Text="12"
+									   FontSize="25px"
+									   TextWrapping="Wrap"
+									   TextAlignment="Center"
+									   Foreground="White"/>
 						</Button>
-						<Button
-					Margin="3px"
-					materialDesign:ButtonAssist.CornerRadius="5"
-					IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
-					Style="{StaticResource MaterialDesignRaisedButton}"
-					Padding="2px"
-					Height="65px"
-					Width="80px" 
-					Click="WidthButton_Click">
-							<TextBlock
-						Text="13"
-						FontSize="25px"
-						TextWrapping="Wrap"
-						TextAlignment="Center"
-						Foreground="White"/>
+						<Button Margin="3px"
+								materialDesign:ButtonAssist.CornerRadius="5"
+								IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+								Style="{StaticResource MaterialDesignRaisedButton}"
+								Padding="2px"
+								Height="65px"
+								Width="80px" 
+								Click="WidthButton_Click">
+							<TextBlock Text="13"
+									   FontSize="25px"
+									   TextWrapping="Wrap"
+									   TextAlignment="Center"
+									   Foreground="White"/>
 						</Button>
-						<Button
-					Margin="3px"
-					materialDesign:ButtonAssist.CornerRadius="5"
-					IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
-					Style="{StaticResource MaterialDesignRaisedButton}"
-					Padding="2px"
-					Height="65px"
-					Width="80px" 
-					Click="WidthButton_Click">
-							<TextBlock
-						Text="14"
-						FontSize="25px"
-						TextWrapping="Wrap"
-						TextAlignment="Center"
-						Foreground="White"/>
+						<Button Margin="3px"
+								materialDesign:ButtonAssist.CornerRadius="5"
+								IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+								Style="{StaticResource MaterialDesignRaisedButton}"
+								Padding="2px"
+								Height="65px"
+								Width="80px" 
+								Click="WidthButton_Click">
+							<TextBlock Text="14"
+									   FontSize="25px"
+									   TextWrapping="Wrap"
+									   TextAlignment="Center"
+									   Foreground="White"/>
 						</Button>
-						<Button
-					Margin="3px"
-					materialDesign:ButtonAssist.CornerRadius="5"
-					IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
-					Style="{StaticResource MaterialDesignRaisedButton}"
-					Padding="2px"
-					Height="65px"
-					Width="80px" 
-					Click="WidthButton_Click">
-							<TextBlock
-						Text="15"
-						FontSize="25px"
-						TextWrapping="Wrap"
-						TextAlignment="Center"
-						Foreground="White"/>
+						<Button Margin="3px"
+								materialDesign:ButtonAssist.CornerRadius="5"
+								IsEnabled="{Binding DataContext.ControlsEnabled, RelativeSource={RelativeSource FindAncestor, AncestorType=Window}}"
+								Style="{StaticResource MaterialDesignRaisedButton}"
+								Padding="2px"
+								Height="65px"
+								Width="80px" 
+								Click="WidthButton_Click">
+							<TextBlock Text="15"
+									   FontSize="25px"
+									   TextWrapping="Wrap"
+									   TextAlignment="Center"
+									   Foreground="White"/>
 						</Button>
 					</StackPanel>
 				</StackPanel>
