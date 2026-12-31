@@ -58,19 +58,6 @@ namespace Spruce_Wood_Loggers_Cut_Tracker.Migrations
                 });
 
             migrationBuilder.CreateTable(
-                name: "LiftResults",
-                columns: table => new
-                {
-                    thickness = table.Column<double>(type: "double precision", nullable: false),
-                    width = table.Column<double>(type: "double precision", nullable: false),
-                    length = table.Column<double>(type: "double precision", nullable: false),
-                    numberOfLifts = table.Column<double>(type: "double precision", nullable: false)
-                },
-                constraints: table =>
-                {
-                });
-
-            migrationBuilder.CreateTable(
                 name: "StandardNumPieces",
                 columns: table => new
                 {
@@ -147,9 +134,6 @@ namespace Spruce_Wood_Loggers_Cut_Tracker.Migrations
 
             migrationBuilder.DropTable(
                 name: "CutLengths");
-
-            migrationBuilder.DropTable(
-                name: "LiftResults");
 
             migrationBuilder.DropTable(
                 name: "StandardSizeRelationships");

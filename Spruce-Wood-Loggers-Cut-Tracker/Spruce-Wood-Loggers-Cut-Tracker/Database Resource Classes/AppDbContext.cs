@@ -43,38 +43,32 @@ namespace Spruce_Wood_Loggers_Cut_Tracker
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
-            try
-            {
-                modelBuilder.Entity<Bundle>()
+            base.OnModelCreating(modelBuilder);
+
+            modelBuilder.Entity<Bundle>()
                     .Property(x => x.timeProcessed)
                     .HasColumnType("timestamp without time zone");
 
-                // Ensure uniqueness for certain fields
-                modelBuilder.Entity<CutLength>()
-                    .HasIndex(l => l.length)
-                    .IsUnique();
+            // Ensure uniqueness for certain fields
+            modelBuilder.Entity<CutLength>()
+                .HasIndex(l => l.length)
+                .IsUnique();
 
-                modelBuilder.Entity<CutSize>()
-                    .HasIndex(s => new { s.thickness, s.width })
-                    .IsUnique();
+            modelBuilder.Entity<CutSize>()
+                .HasIndex(s => new { s.thickness, s.width })
+                .IsUnique();
 
-                modelBuilder.Entity<StandardNumPieces>()
-                    .HasIndex(s => s.numPieces)
-                    .IsUnique();
+            modelBuilder.Entity<StandardNumPieces>()
+                .HasIndex(s => s.numPieces)
+                .IsUnique();
 
-                modelBuilder.Entity<StandardSizeRelationship>()
-                    .HasIndex(s => new { s.StandardNumPiecesId, s.CutSizeId })
-                    .IsUnique();
+            modelBuilder.Entity<StandardSizeRelationship>()
+                .HasIndex(s => new { s.StandardNumPiecesId, s.CutSizeId })
+                .IsUnique();
 
-                modelBuilder.Entity<LiftResult>().HasNoKey();
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show($"Error configuring database model: {ex.Message}\n\nApplication may need to be restarted.",
-                    "Database Model Configuration Error",
-                    MessageBoxButton.OK,
-                    MessageBoxImage.Error);
-            }
+            modelBuilder.Entity<LiftResult>()
+                .HasNoKey()
+                .ToView(null); ;
         }
     }
 }

@@ -12,8 +12,8 @@ using Spruce_Wood_Loggers_Cut_Tracker;
 namespace Spruce_Wood_Loggers_Cut_Tracker.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20260902180008_InitialCreate")]
-    partial class InitialCreate
+    [Migration("20261231193743_InitialDatabaseData")]
+    partial class InitialDatabaseData
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -25,7 +25,7 @@ namespace Spruce_Wood_Loggers_Cut_Tracker.Migrations
 
             NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
 
-            modelBuilder.Entity("Spruce_Wood_Loggers_ERP.Bundle", b =>
+            modelBuilder.Entity("Spruce_Wood_Loggers_Cut_Tracker.Bundle", b =>
                 {
                     b.Property<int>("id")
                         .ValueGeneratedOnAdd()
@@ -57,7 +57,7 @@ namespace Spruce_Wood_Loggers_Cut_Tracker.Migrations
                     b.ToTable("Bundles");
                 });
 
-            modelBuilder.Entity("Spruce_Wood_Loggers_ERP.Database_Objects.CutLength", b =>
+            modelBuilder.Entity("Spruce_Wood_Loggers_Cut_Tracker.Database_Objects.CutLength", b =>
                 {
                     b.Property<int>("id")
                         .ValueGeneratedOnAdd()
@@ -76,7 +76,7 @@ namespace Spruce_Wood_Loggers_Cut_Tracker.Migrations
                     b.ToTable("CutLengths");
                 });
 
-            modelBuilder.Entity("Spruce_Wood_Loggers_ERP.Database_Objects.CutSize", b =>
+            modelBuilder.Entity("Spruce_Wood_Loggers_Cut_Tracker.Database_Objects.CutSize", b =>
                 {
                     b.Property<int>("id")
                         .ValueGeneratedOnAdd()
@@ -98,13 +98,13 @@ namespace Spruce_Wood_Loggers_Cut_Tracker.Migrations
                     b.ToTable("CutSizes");
                 });
 
-            modelBuilder.Entity("Spruce_Wood_Loggers_ERP.Database_Objects.LiftResult", b =>
+            modelBuilder.Entity("Spruce_Wood_Loggers_Cut_Tracker.Database_Objects.LiftResult", b =>
                 {
                     b.Property<double>("length")
                         .HasColumnType("double precision");
 
-                    b.Property<double>("numberOfLifts")
-                        .HasColumnType("double precision");
+                    b.Property<int>("numberOfLifts")
+                        .HasColumnType("integer");
 
                     b.Property<double>("thickness")
                         .HasColumnType("double precision");
@@ -112,10 +112,12 @@ namespace Spruce_Wood_Loggers_Cut_Tracker.Migrations
                     b.Property<double>("width")
                         .HasColumnType("double precision");
 
-                    b.ToTable("LiftResults");
+                    b.ToTable((string)null);
+
+                    b.ToView(null, (string)null);
                 });
 
-            modelBuilder.Entity("Spruce_Wood_Loggers_ERP.Database_Objects.StandardNumPieces", b =>
+            modelBuilder.Entity("Spruce_Wood_Loggers_Cut_Tracker.Database_Objects.StandardNumPieces", b =>
                 {
                     b.Property<int>("id")
                         .ValueGeneratedOnAdd()
@@ -134,7 +136,7 @@ namespace Spruce_Wood_Loggers_Cut_Tracker.Migrations
                     b.ToTable("StandardNumPieces");
                 });
 
-            modelBuilder.Entity("Spruce_Wood_Loggers_ERP.Database_Objects.StandardSizeRelationship", b =>
+            modelBuilder.Entity("Spruce_Wood_Loggers_Cut_Tracker.Database_Objects.StandardSizeRelationship", b =>
                 {
                     b.Property<int>("id")
                         .ValueGeneratedOnAdd()
@@ -158,15 +160,15 @@ namespace Spruce_Wood_Loggers_Cut_Tracker.Migrations
                     b.ToTable("StandardSizeRelationships");
                 });
 
-            modelBuilder.Entity("Spruce_Wood_Loggers_ERP.Database_Objects.StandardSizeRelationship", b =>
+            modelBuilder.Entity("Spruce_Wood_Loggers_Cut_Tracker.Database_Objects.StandardSizeRelationship", b =>
                 {
-                    b.HasOne("Spruce_Wood_Loggers_ERP.Database_Objects.CutSize", "CutSize")
+                    b.HasOne("Spruce_Wood_Loggers_Cut_Tracker.Database_Objects.CutSize", "CutSize")
                         .WithMany()
                         .HasForeignKey("CutSizeId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Spruce_Wood_Loggers_ERP.Database_Objects.StandardNumPieces", "StandardNumPieces")
+                    b.HasOne("Spruce_Wood_Loggers_Cut_Tracker.Database_Objects.StandardNumPieces", "StandardNumPieces")
                         .WithMany()
                         .HasForeignKey("StandardNumPiecesId")
                         .OnDelete(DeleteBehavior.Cascade)
