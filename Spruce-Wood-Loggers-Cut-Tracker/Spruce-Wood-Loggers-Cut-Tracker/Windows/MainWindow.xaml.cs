@@ -260,7 +260,7 @@ namespace Spruce_Wood_Loggers_Cut_Tracker
                 else
                 {
                     MessageBox.Show($"The Daily Report may not have been successfully created.",
-                                       "Report Creation Waring",
+                                       "Report Creation Warning",
                                        MessageBoxButton.OK,
                                        MessageBoxImage.Warning);
                 }
