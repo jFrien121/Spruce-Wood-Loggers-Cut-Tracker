@@ -21,5 +21,18 @@ namespace Spruce_Wood_Loggers_Cut_Tracker.Helper_Classes
         public static readonly string ConfigPath = Path.Combine(AppDataDirectory, "CutTrackerDBSettings.json");
 
         public static readonly string ReportsDirectory = Path.Combine(AppDataDirectory, "Daily-Reports");
+
+        public static void EnsureAppDataDirectoryExists()
+        {
+            if (!Directory.Exists(AppDataDirectory))
+            {
+                Directory.CreateDirectory(AppDataDirectory);
+            }
+
+            if (!Directory.Exists(ReportsDirectory))
+            {
+                Directory.CreateDirectory(ReportsDirectory);
+            }
+        }
     }
 }

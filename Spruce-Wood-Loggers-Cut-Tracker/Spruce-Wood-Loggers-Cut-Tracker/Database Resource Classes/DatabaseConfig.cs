@@ -1,6 +1,4 @@
 ﻿using Spruce_Wood_Loggers_Cut_Tracker.Helper_Classes;
-using System.Configuration;
-using System.IO;
 using System.Windows;
 
 /**
@@ -22,6 +20,7 @@ namespace Spruce_Wood_Loggers_Cut_Tracker
         {
             try
             {
+                AppPaths.EnsureAppDataDirectoryExists();
                 return AppPaths.ConfigPath;
             }
             catch (Exception ex)
